@@ -1,0 +1,8 @@
+{
+  "name": "Hayot Yo'li - Shaxsiy Nazorat Platformasi",
+  "description": "Rejalar, maqsadlar, moliya va kunlik tartibni boshqarish uchun mukammal Life OS platformasi.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
